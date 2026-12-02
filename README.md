@@ -31,6 +31,34 @@ This is the CSE 598 Agentic AI capstone project, Group 14. Stakeholder: Huaiyuan
 - **Remembers mistakes.** Graded quizzes and flashcards feed the learner's wrong
   answers into the tutor's notes, which shape the next lesson.
 
+## See it in action
+
+These are real screenshots from the running app, built from an uploaded gradient descent reading.
+
+**Lessons built from your file, and questions answered with citations**
+
+![Generated slides and a cited answer in chat](assets/screenshots/slides.jpg)
+
+A lesson generated from the uploaded reading. Each slide has developed bullets with bold key terms and rendered math, a "from your materials" tag, the source file it was built from, and an "Ask about this slide" button. On the left, the question "why do we subtract the gradient?" is answered with a citation back to the exact source passage.
+
+**Grounded quizzes, graded by meaning**
+
+![A quiz generated from the material](assets/screenshots/quiz.jpg)
+
+A quiz built from the material. Every question is tagged "from your materials", and answers are graded by meaning rather than exact match.
+
+**Mind maps, with every node tied to the source**
+
+![A mind map with per-node source tags](assets/screenshots/mindmap.jpg)
+
+The same topic as a mind map. Each node carries a "from materials" tag, a node added from general knowledge is marked supplementary, and clicking a node shows its detail and citation.
+
+**The tutor remembers you**
+
+![The learner profile showing the tutor's running notes](assets/screenshots/memory.jpg)
+
+The learner profile shows the running notes the tutor keeps. Here it has recorded the learner's level and goal, and that they asked why gradient descent subtracts the gradient. These notes are read before each new lesson, so the next lesson adapts.
+
 ## How it works
 
 Each chat turn runs through a small agent graph:
@@ -254,3 +282,10 @@ Group 14. Each member owns a part of the system. Pull requests and commits are t
 Secrets live in `.env` files and are never committed. Copy each `.env.example` to
 `.env` and fill in the values. The chat model is set in `backend/.env`, so moving
 from OpenAI to the ASU CreateAI key later is a config change.
+
+## Demo video
+
+A full walkthrough of the app: uploading a file, generating a lesson, steering it in
+chat, and the tutor adapting. Click to play.
+
+[![Watch the demo video](assets/screenshots/demo-thumb.jpg)](assets/demo.mp4)
